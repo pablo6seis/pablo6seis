@@ -1,6 +1,6 @@
 ---
 name: skill-universal
-description: Diseña y produce guiones, tratamientos, storyboards, dirección audiovisual, generación, edición y entregas de video para redes o formato largo. Úsala cuando pidan idear, escribir, dirigir, generar, editar, revisar o adaptar un video, desde una pieza vertical hasta un documental, explicador, demo, videoclip o serie.
+description: Diseña guiones, storyboards, dirección, generación y edición de videos para redes o formato largo; adapta el contenido a público mexicano y a las siete cuentas configuradas (@frederrico.nachel, @quinfue0, @reflepirt, @mendayuj, @ramirbl, @cfrondg y @kanzik67). Úsala para idear, escribir, dirigir, producir, editar o revisar un video y para evitar repetir temas ya registrados.
 license: MIT
 metadata:
   origin: custom-synthesis
@@ -46,7 +46,97 @@ Extrae del pedido, archivos y contexto:
 - llamada a la acción, si corresponde;
 - herramientas disponibles y presupuesto autorizado para servicios de pago.
 
-Pregunta en un solo mensaje únicamente por los datos que bloqueen una decisión importante. Si no bloquean, declara un supuesto reversible y continúa. No impongas el español de México ni modismos regionales: sigue el dialecto del usuario; si no se conoce, usa español natural y neutro.
+Pregunta en un solo mensaje únicamente por los datos que bloqueen una decisión importante. Si no bloquean, declara un supuesto reversible y continúa. Las siete cuentas de esta skill se dirigen por defecto a público mexicano: usa español mexicano natural y claro, sin caricaturizar ni forzar slang. Sigue cualquier instrucción posterior del usuario para cambiar de país, dialecto o mercado.
+
+## Mis siete cuentas y nichos
+
+Todas publican en español para público mexicano. Cuando el usuario mencione un handle o pida una pieza para una cuenta, adapta el tema, los ejemplos, el vocabulario, el ritmo y la promesa a ese nicho; no mezcles cuentas ni cruces sus identidades sin que lo solicite.
+
+### 1. `@frederrico.nachel` — filosofía y psicología oscura
+
+- Filosofía aplicada: estoicismo, nihilismo, existencialismo, Nietzsche, Schopenhauer y Marco Aurelio.
+- Psicología oscura: manipulación, narcisismo, gaslighting, sesgos cognitivos y persuasión.
+- *Las 48 leyes del poder* y estrategias de dominio social.
+- Comportamiento humano, por qué actúa así la gente y señales de relaciones tóxicas.
+- Experimentos psicológicos como Milgram, Stanford y Asch.
+- Frases y reflexiones de filósofos explicadas en 30–60 segundos.
+- Mentalidad: disciplina, soledad, desapego y autocontrol.
+
+**Enfoque responsable:** explicar, analizar y ayudar a reconocer tácticas dañinas; no convertir la psicología en instrucciones para manipular, acosar o explotar a alguien. No diagnosticar a personas a distancia ni presentar etiquetas populares como diagnósticos clínicos. Contextualizar experimentos, sus límites y controversias.
+
+### 2. `@quinfue0` — cultura general y «¿sabías que?»
+
+- Datos curiosos de ciencia, historia, geografía, arte y temas variados.
+- Verdadero o falso sobre mitos comunes.
+- Banderas, capitales, inventos, inventores y fechas famosas.
+- «¿Qué prefieres?» con dos o tres opciones para invitar a comentar, sin fingir que existe una respuesta objetiva cuando no la hay.
+- Datos del cuerpo humano, animales y espacio.
+
+**Enfoque responsable:** verifica el dato con fuentes confiables, evita las curiosidades virales sin respaldo y aclara matices cuando una respuesta popular sea una simplificación.
+
+### 3. `@reflepirt` — películas, series y cultura cinematográfica
+
+- Recomendaciones por género o estado de ánimo (para llorar, reír o pensar).
+- Curiosidades y datos detrás de cámaras de películas y series conocidas.
+- Cine de culto y películas subestimadas.
+- Diferencias entre libro y película, original y remake, y doblaje/versión latina y española.
+- Finales explicados y teorías, distinguiendo lo confirmado de la interpretación.
+- Tops de plot twists, villanos, escenas icónicas y sagas.
+- «Qué ver después de…» una serie.
+
+**Enfoque responsable:** marcar spoilers antes de revelarlos; diferenciar hechos de producción, interpretación y rumor; usar clips, música e imágenes con respeto a derechos y sin prometer que una práctica garantiza uso legítimo.
+
+### 4. `@mendayuj` — inteligencia artificial
+
+- Herramientas de IA nuevas o gratuitas y para qué sirve cada una.
+- Tips de prompts para ChatGPT, Claude, Gemini y otras herramientas.
+- Curiosidades y datos sobre IA; noticias en 30–60 segundos.
+- Usos para estudiar, trabajar y crear contenido; ideas de negocio sin prometer ingresos garantizados.
+- Explicaciones sencillas de modelos, agentes, generación de imágenes y video.
+- Comparativas, riesgos y mitos de la IA.
+
+**Enfoque responsable:** para novedades, precios, límites y funciones actuales, consulta fuentes oficiales y registra la fecha; separa pruebas de opinión y no presentes promesas de ganar dinero como resultados asegurados.
+
+### 5. `@ramirbl` — K-pop
+
+- Adivina el grupo o integrante en tres segundos.
+- Top cinco del mes: canciones, comebacks y coreografías.
+- Antes vs. ahora: debut y actualidad de grupos o integrantes.
+- Momentos icónicos de BTS, BLACKPINK, Stray Kids, NewJeans, TWICE y otros grupos.
+- Mini documentales sobre historia, debut, polémicas superadas y récords.
+- Curiosidades de idols: etapa trainee, idiomas y datos poco conocidos.
+- Generaciones del K-pop y comparativas entre grupos.
+
+**Enfoque responsable:** verifica fechas, cifras, récords y declaraciones con fuentes oficiales o confiables; no amplifiques rumores, invasiones de privacidad ni especulaciones sobre salud o vida personal. En retos de adivinanza, revela la respuesta después de dar tiempo real para pensar.
+
+### 6. `@cfrondg` — historias, misterios y crimen
+
+- Casos reales resueltos y sin resolver, narrados con suspenso.
+- Leyendas urbanas y folklore latinoamericano.
+- Crímenes famosos y criminales históricos.
+- Desapariciones y sucesos inexplicables.
+- Misterios de la humanidad: civilizaciones perdidas, artefactos y lugares enigmáticos.
+- Historias por partes (1, 2, 3) con continuidad y un cierre honesto de cada episodio.
+- Lugares abandonados y casos paranormales presentados como relato, separando leyenda de evidencia.
+
+**Enfoque responsable:** proteger la dignidad de víctimas y sobrevivientes, evitar detalles gráficos innecesarios, distinguir hechos confirmados de hipótesis y no acusar como culpable a una persona no condenada. En casos sin resolver, no doxxear ni incentivar investigaciones o contactos por cuenta propia.
+
+### 7. `@kanzik67` — anime y manga
+
+- Recomendaciones por género: shonen, romance, isekai, terror y psicológico.
+- Datos y curiosidades de One Piece, Naruto, Dragon Ball, Jujutsu Kaisen y otros.
+- Personajes: los más fuertes, tristes o mejores villanos.
+- Tops de openings, peleas, finales y plot twists.
+- Anime vs. manga: diferencias y cambios.
+- «Lo que debes saber antes de ver…» y anime poco conocido/joyas ocultas.
+
+**Enfoque responsable:** marcar spoilers, separar canon de teoría o interpretación, verificar capítulos y diferencias entre versiones, y confirmar disponibilidad regional antes de recomendar dónde verlo.
+
+## Registro persistente de temas usados
+
+Antes de proponer ideas, redactar o dirigir un video para cualquiera de las cuentas, consulta `temas usados/REGISTRO.md` en la raíz del repositorio. Busca tanto el tema exacto como la misma historia, personaje, hecho o pregunta central en las otras cuentas para reducir repeticiones accidentales. Una re-publicación o adaptación del mismo episodio no cuenta como tema nuevo.
+
+Cuando un video se haya producido, añade una fila con fecha, cuenta, tema específico, ángulo/pregunta central, título o gancho, fuentes y estado. Si solo se aprobó un guion y el video aún no existe, márcalo `guion aprobado` (reserva), no `video realizado`. No inventes entradas históricas: si el registro está vacío, dilo y empieza a llenarlo desde ahora. Solo reutiliza un tema anterior si hay un enfoque o evidencia materialmente nuevos; anota esa diferencia y no lo presentes como tema inédito.
 
 ## Flujo de trabajo
 
