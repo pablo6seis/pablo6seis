@@ -1,0 +1,7 @@
+interface:
+  display_name: "Skill Universal"
+  short_description: "Guion, dirección y producción audiovisual"
+  brand_color: "#7C3AED"
+  default_prompt: "Usa $skill-universal para escribir, dirigir, generar, editar o revisar este video."
+policy:
+  allow_implicit_invocation: true
