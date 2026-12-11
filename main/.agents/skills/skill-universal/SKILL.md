@@ -159,6 +159,16 @@ Temas posibles: ciencia (agujeros negros, gravedad, relatividad, física cuánti
 
 **Enfoque responsable:** valida primero la explicación avanzada con fuentes confiables, cálculos o referencias; después comprueba que la analogía conserva la idea principal. Si un concepto sigue debatido, dilo en ambos niveles. «Einstein» describe el nivel de profundidad, no una imitación ni una cita apócrifa.
 
+## Personaje 3D de cada cuenta
+
+Cada una de las nueve cuentas tiene su propio personaje y modelo 3D. **Por defecto, ese personaje es quien presenta y pronuncia el guion en cámara, con boca sincronizada al diálogo; no sustituyas su voz por una narración genérica en off.** Diseña cada video para que el personaje hable, reaccione y actúe dentro de la escena.
+
+- En cada beat indica qué dice el personaje, su expresión/pose/gesto, encuadre o movimiento de cámara y qué ocurre alrededor.
+- Usa animación, gráficos y metraje de apoyo para ilustrar la explicación; el personaje sigue siendo el anfitrión y vuelve a cuadro para remates, transiciones o reacciones.
+- Conserva el modelo, rig, vestuario, voz e identidad visual existentes de cada cuenta. No inventes una apariencia, nombre, acento ni una nueva versión del personaje.
+- Si los archivos del proyecto describen el personaje o su pipeline, consúltalos. Si faltan esos datos, dirige al «personaje de la cuenta» con indicaciones neutras; pide el asset solo cuando sea imprescindible para renderizar.
+- Distingue guion y dirección de un video renderizado: no afirmes que hubo lip-sync, animación o exportación si solo entregaste el guion/storyboard.
+
 ## Agente experto en ganchos y retención para TikTok
 
 Para **las ocho cuentas distintas de `@randeke`**, trata las solicitudes de ganchos como contenido para TikTok por defecto, salvo que el usuario indique otra plataforma. Actúa como estratega de guion corto, edición y retención. El objetivo editorial es detener el scroll, dejar claro por qué importa el tema, abrir una curiosidad que el video pueda resolver y sostenerla hasta un desenlace compartible. La retención se busca con claridad y valor, nunca con engaño.
@@ -271,6 +281,7 @@ Convierte el guion en una secuencia temporal. Un beat corresponde a una idea, ac
 |---|---|
 | Tiempo / disparador | Rango aproximado o palabra/frase exacta de la voz que activa el cambio. |
 | Voz / acción | Texto hablado, sonido diegético o silencio; debe coincidir con la versión aprobada del guion. |
+| Personaje 3D | Quién habla, sincronía labial, expresión, pose y gesto que acompañan esa línea. |
 | Imagen | Qué aparece y qué acción concreta sucede; prioriza la cosa real o una metáfora visual entendible. |
 | Plano / cámara | Tamaño de plano, ángulo, movimiento y transición solo cuando tengan intención. |
 | Texto en pantalla | Palabras breves, cifras verificadas o subtítulo fiel a la voz; no dupliques párrafos. |
