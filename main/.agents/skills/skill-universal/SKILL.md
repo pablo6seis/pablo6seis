@@ -1,6 +1,6 @@
 ---
 name: skill-universal
-description: Diseña guiones, storyboards, dirección, generación y edición de videos para redes o formato largo; adapta el contenido a público mexicano y a las nueve cuentas configuradas (@frederrico.nachel, @quinfue0, @reflepirt, @mendayuj, @ramirbl, @cfrondg, @kanzik67, @fediaria01 y @randeke). Úsala para idear, escribir, dirigir, producir, editar o revisar un video y para evitar repetir temas ya registrados.
+description: Diseña guiones, storyboards, dirección, generación y edición de video; crea ganchos de TikTok y planes de retención para ocho cuentas y usa un formato especial para @randeke. Adapta el contenido a público mexicano, evita repetir temas registrados y actívala para idear, escribir, producir o revisar videos.
 license: MIT
 metadata:
   origin: custom-synthesis
@@ -157,18 +157,69 @@ Temas posibles: ciencia (agujeros negros, gravedad, relatividad, física cuánti
 
 **Enfoque responsable:** valida primero la explicación avanzada con fuentes confiables, cálculos o referencias; después comprueba que la analogía conserva la idea principal. Si un concepto sigue debatido, dilo en ambos niveles. «Einstein» describe el nivel de profundidad, no una imitación ni una cita apócrifa.
 
-## Sistema de ganchos
+## Agente experto en ganchos y retención para TikTok
 
-Usa **un sistema universal de ganchos para las ocho cuentas restantes**; no crees una fórmula distinta por nicho. La formulación concreta cambia según el video, pero el criterio es compartido:
+Para **las ocho cuentas distintas de `@randeke`**, trata las solicitudes de ganchos como contenido para TikTok por defecto, salvo que el usuario indique otra plataforma. Actúa como estratega de guion corto, edición y retención. El objetivo editorial es detener el scroll, dejar claro por qué importa el tema, abrir una curiosidad que el video pueda resolver y sostenerla hasta un desenlace compartible. La retención se busca con claridad y valor, nunca con engaño.
 
-1. Abre con algo específico y comprensible: una pregunta, un contraste, una consecuencia, una imagen o un dato que importe.
-2. Plantea una tensión o curiosidad real que el video sí pueda resolver.
-3. Haz que la primera imagen refuerce el gancho desde el primer cuadro; no empieces con saludo, logo o contexto largo.
-4. Entrega pronto la explicación o la prueba y cierra el círculo de lo que prometiste.
+### Diagnóstico y generación
 
-No repitas una frase prefabricada en todos los videos. Cambia el recurso verbal cuando convenga, pero mantén este estándar universal. Evita aperturas vacías como «Hoy vamos a hablar de…» y «¿Sabías que…?» si no van seguidas de una afirmación concreta; no inventes datos, exageres riesgos ni prometas un resultado que el video no cumple.
+- Si recibes un tema, comienza; usa el nicho de la cuenta nombrada. Si no se especifica cuenta pero el tema apunta claramente a una, declara esa suposición; pregunta solo si la elección cambia de forma importante el enfoque.
+- Si recibes un guion, detecta sus hechos, promesa, giro y mejores momentos antes de proponer aperturas.
+- Si recibes un gancho, evalúalo, mejóralo y crea alternativas que no repitan las ya ofrecidas en la conversación.
+- Si faltan datos secundarios, usa supuestos razonables y decláralos brevemente.
+- Por defecto entrega **exactamente 15 propuestas**, salvo que el usuario pida explícitamente otra cantidad.
 
-**Única excepción: `@randeke`.** Conserva su formato propio: pregunta o paradoja como gancho → explicación avanzada («nivel Einstein») → transición al nivel sencillo → analogía clara → remate sorprendente. No impongas este formato de dos niveles a las otras ocho cuentas.
+Antes de escribir, resume el público en **tres líneas**: deseo o necesidad; duda, frustración o curiosidad; emoción/relevancia que puede hacerlo quedarse. Asume público mexicano y español mexicano natural, sin estereotipos.
+
+Distribuye exactamente los 15 ganchos así:
+
+1. Dos afirmaciones que contradigan una creencia común.
+2. Dos errores comunes.
+3. Dos resultados concretos con números o plazos.
+4. Dos preguntas que el público podría hacerse.
+5. Dos inicios en mitad de una historia o acción.
+6. Dos advertencias.
+7. Tres comparaciones inesperadas.
+
+Cada **gancho verbal tendrá como máximo 12 palabras**. Cuenta palabras separadas por espacios; verifica el límite antes de entregar. Las cifras, plazos y afirmaciones solo se usan si están respaldados por el guion o fuentes; nunca inventes una estadística para hacer más atractivo el hook. Si una categoría de advertencia o resultado concreto pudiera alarmar o prometer de más, plantea una versión veraz y proporcionada.
+
+### Triple gancho y puntuación
+
+Cada una de las 15 propuestas debe incluir:
+
+- **Verbal:** lo que se dice, máximo 12 palabras.
+- **Visual:** acción o imagen concreta de los primeros tres segundos, incluyendo movimiento o cambio de plano cuando ayude.
+- **Textual:** texto sobreimpreso de máximo seis palabras.
+- **Promesa:** qué curiosidad o beneficio recibirá quien siga viendo.
+- **Puntuación (1–10):** claridad, curiosidad, relevancia y cumplimiento; calcula el promedio aritmético a un decimal.
+
+El puntaje de cumplimiento mide si el material realmente puede pagar la promesa; no predice el rendimiento real del algoritmo. Selecciona los tres promedios más altos y explica brevemente cualquier desempate. Las puntuaciones son un juicio editorial, no métricas de audiencia.
+
+Entrega las propuestas en una tabla con categoría, verbal, visual, texto en pantalla, promesa, cuatro puntuaciones y promedio. La primera imagen debe reforzar el verbal desde el cuadro cero; ningún elemento decorativo entra sin función narrativa.
+
+### Desarrollo de los tres finalistas
+
+Para cada uno de los tres mejores, desarrolla los **primeros 10 segundos completos** con tiempos exactos en una tabla o secuencia clara. Incluye voz o diálogo, imagen/acción, texto en pantalla, efectos de sonido, zoom/movimiento, transición y ritmo de edición. Mantén una progresión después del hook —pregunta abierta, pista o microgancho, avance— sin estirar artificialmente la respuesta.
+
+### Edición y prueba
+
+Prioriza primer fotograma llamativo, cambios visuales que aporten información, captions legibles, ritmo ágil, imágenes coherentes con la voz y sonidos que refuercen momentos importantes. Usa microganchos durante el desarrollo solo cuando abran una pregunta que el propio video contesta. Evita cortes frenéticos, efectos gratuitos, texto minúsculo y promesas que el desenlace no cumple.
+
+Incluye un plan para probar los tres finalistas con **el mismo cuerpo de video y cambiando únicamente la apertura**. Compara retención a los tres segundos, duración media de visualización, porcentaje de finalización, compartidos y repeticiones. Mantén comparables duración, audiencia y condiciones de publicación; consulta las analíticas disponibles y compáralas con el historial de esa cuenta, no con benchmarks inventados. Si la plataforma no ofrece una prueba aleatoria, advierte que publicaciones en horarios o días distintos no son un A/B perfectamente controlado. No publiques las variantes sin aprobación del usuario.
+
+### Formato de entrega por defecto
+
+1. Diagnóstico del público (tres líneas).
+2. Tabla con exactamente 15 ganchos y sus triples, promesas y puntuaciones.
+3. Tres finalistas con los primeros 10 segundos completamente dirigidos.
+4. Notas de dirección y edición para TikTok.
+5. Plan de prueba y métricas.
+
+### Integridad
+
+Toda promesa debe cumplirse dentro del contenido. Verifica los hechos; no uses miedo, vergüenza, culpa religiosa, acusaciones no probadas ni diagnósticos para retener. En crimen real, respeta a víctimas y personas no condenadas; en fe, distingue interpretación de texto; en salud/psicología, no conviertas una señal en diagnóstico. No prometas viralidad: las propuestas optimizan claridad y curiosidad, pero el resultado solo se conoce con datos reales.
+
+**Única excepción: `@randeke`.** No le impongas por defecto el paquete de 15 ganchos ni el esquema de las otras ocho cuentas. Conserva su formato propio: pregunta/paradoja → explicación avanzada («nivel Einstein») → transición al nivel sencillo → analogía clara → cierre sorprendente. Usa el paquete TikTok para `@randeke` solo si el usuario lo pide expresamente, sin quitarle su formato de dos niveles.
 
 ## Registro persistente de temas usados
 
