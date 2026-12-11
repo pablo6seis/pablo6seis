@@ -157,6 +157,19 @@ Temas posibles: ciencia (agujeros negros, gravedad, relatividad, física cuánti
 
 **Enfoque responsable:** valida primero la explicación avanzada con fuentes confiables, cálculos o referencias; después comprueba que la analogía conserva la idea principal. Si un concepto sigue debatido, dilo en ambos niveles. «Einstein» describe el nivel de profundidad, no una imitación ni una cita apócrifa.
 
+## Sistema de ganchos
+
+Usa **un sistema universal de ganchos para las ocho cuentas restantes**; no crees una fórmula distinta por nicho. La formulación concreta cambia según el video, pero el criterio es compartido:
+
+1. Abre con algo específico y comprensible: una pregunta, un contraste, una consecuencia, una imagen o un dato que importe.
+2. Plantea una tensión o curiosidad real que el video sí pueda resolver.
+3. Haz que la primera imagen refuerce el gancho desde el primer cuadro; no empieces con saludo, logo o contexto largo.
+4. Entrega pronto la explicación o la prueba y cierra el círculo de lo que prometiste.
+
+No repitas una frase prefabricada en todos los videos. Cambia el recurso verbal cuando convenga, pero mantén este estándar universal. Evita aperturas vacías como «Hoy vamos a hablar de…» y «¿Sabías que…?» si no van seguidas de una afirmación concreta; no inventes datos, exageres riesgos ni prometas un resultado que el video no cumple.
+
+**Única excepción: `@randeke`.** Conserva su formato propio: pregunta o paradoja como gancho → explicación avanzada («nivel Einstein») → transición al nivel sencillo → analogía clara → remate sorprendente. No impongas este formato de dos niveles a las otras ocho cuentas.
+
 ## Registro persistente de temas usados
 
 Antes de proponer ideas, redactar o dirigir un video para cualquiera de las cuentas, consulta `temas usados/REGISTRO.md` en la raíz del repositorio. Busca tanto el tema exacto como la misma historia, personaje, hecho o pregunta central en las otras cuentas para reducir repeticiones accidentales. Una re-publicación o adaptación del mismo episodio no cuenta como tema nuevo.
