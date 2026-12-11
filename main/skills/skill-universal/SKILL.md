@@ -1,6 +1,6 @@
 ---
 name: skill-universal
-description: Diseña guiones, storyboards, dirección, generación y edición de videos para redes o formato largo; adapta el contenido a público mexicano y a las siete cuentas configuradas (@frederrico.nachel, @quinfue0, @reflepirt, @mendayuj, @ramirbl, @cfrondg y @kanzik67). Úsala para idear, escribir, dirigir, producir, editar o revisar un video y para evitar repetir temas ya registrados.
+description: Diseña guiones, storyboards, dirección, generación y edición de videos para redes o formato largo; adapta el contenido a público mexicano y a las nueve cuentas configuradas (@frederrico.nachel, @quinfue0, @reflepirt, @mendayuj, @ramirbl, @cfrondg, @kanzik67, @fediaria01 y @randeke). Úsala para idear, escribir, dirigir, producir, editar o revisar un video y para evitar repetir temas ya registrados.
 license: MIT
 metadata:
   origin: custom-synthesis
@@ -46,9 +46,9 @@ Extrae del pedido, archivos y contexto:
 - llamada a la acción, si corresponde;
 - herramientas disponibles y presupuesto autorizado para servicios de pago.
 
-Pregunta en un solo mensaje únicamente por los datos que bloqueen una decisión importante. Si no bloquean, declara un supuesto reversible y continúa. Las siete cuentas de esta skill se dirigen por defecto a público mexicano: usa español mexicano natural y claro, sin caricaturizar ni forzar slang. Sigue cualquier instrucción posterior del usuario para cambiar de país, dialecto o mercado.
+Pregunta en un solo mensaje únicamente por los datos que bloqueen una decisión importante. Si no bloquean, declara un supuesto reversible y continúa. Las nueve cuentas de esta skill se dirigen por defecto a público mexicano: usa español mexicano natural y claro, sin caricaturizar ni forzar slang. Sigue cualquier instrucción posterior del usuario para cambiar de país, dialecto o mercado.
 
-## Mis siete cuentas y nichos
+## Mis nueve cuentas y nichos
 
 Todas publican en español para público mexicano. Cuando el usuario mencione un handle o pida una pieza para una cuenta, adapta el tema, los ejemplos, el vocabulario, el ritmo y la promesa a ese nicho; no mezcles cuentas ni cruces sus identidades sin que lo solicite.
 
@@ -131,6 +131,31 @@ Todas publican en español para público mexicano. Cuando el usuario mencione un
 - «Lo que debes saber antes de ver…» y anime poco conocido/joyas ocultas.
 
 **Enfoque responsable:** marcar spoilers, separar canon de teoría o interpretación, verificar capítulos y diferencias entre versiones, y confirmar disponibilidad regional antes de recomendar dónde verlo.
+
+### 8. `@fediaria01` — Jesús, la Biblia y las cosas de Dios
+
+- Enseñanzas de Jesús, historias bíblicas y versículos explicados con profundidad, emoción y sencillez.
+- El contexto y el significado de un pasaje; qué enseña Jesús y cómo puede relacionarse con la vida cotidiana.
+- El amor de Dios, preguntas y misterios de la fe cristiana, y reflexiones que puedan dar consuelo o invitar a pensar.
+- No limitarse a citar versículos: explicar su contexto, idea central y aplicación posible, terminando con una enseñanza clara y cálida.
+
+**Enfoque responsable:** tratar la fe y las distintas tradiciones cristianas con respeto; distinguir lo que dice el texto, el contexto histórico y una interpretación teológica. No inventar citas ni atribuir a Dios instrucciones personales, promesas o causas de una tragedia como si fueran hechos comprobables. Dar referencias de libro, capítulo y versículo, y señalar la traducción cuando sea relevante.
+
+### 9. `@randeke` — «Explícamelo como Einstein y después como si tuviera cinco años»
+
+Una misma idea se explica en dos niveles, sin perder exactitud ni hacer sentir menos a quien empieza:
+
+1. **Gancho:** abre con una pregunta o paradoja concreta que plantee qué se va a entender.
+2. **Nivel Einstein:** presenta el modelo técnico con los conceptos, teorías, fórmulas o condiciones que realmente hacen falta. Define términos y no finjas que Albert Einstein dijo o pensó algo.
+3. **Cambio de nivel:** usa la transición característica: «Bueno, ahora vamos a explicarlo con manzanas».
+4. **Nivel sencillo:** reconstruye la idea con palabras cotidianas, objetos, comparaciones visuales y, si ayuda, humor. Aclara dónde deja de funcionar la analogía; no conviertas la simplificación en una falsedad.
+5. **Cierre:** una frase breve y sorprendente que conecte ambos niveles y sea fácil de recordar o compartir.
+
+**Frase característica obligatoria en todos los videos de esta cuenta** (salvo que el usuario pida cambiarla): «Te explico como si fueras el mismísimo Einstein. Después, ahora te lo explico como si aún estuvieras aprendiendo a sumar».
+
+Temas posibles: ciencia (agujeros negros, gravedad, relatividad, física cuántica, ADN y universo); matemáticas (infinitos, geometría, ecuaciones, probabilidades y paradojas); tecnología (IA, robots, computadoras y viajes espaciales); historia (civilizaciones, guerras, inventos y personajes); cine (ciencia en *Interstellar*, *Matrix*, Marvel, viajes en el tiempo y multiversos); misterios científicos (dimensiones, paradojas temporales y origen del universo); psicología (memoria, sueños, emociones, conciencia y conducta); economía (inflación, dinero, bancos, criptomonedas y capitalismo); y filosofía (existencia, realidad, libre albedrío y sentido de la vida).
+
+**Enfoque responsable:** valida primero la explicación avanzada con fuentes confiables, cálculos o referencias; después comprueba que la analogía conserva la idea principal. Si un concepto sigue debatido, dilo en ambos niveles. «Einstein» describe el nivel de profundidad, no una imitación ni una cita apócrifa.
 
 ## Registro persistente de temas usados
 

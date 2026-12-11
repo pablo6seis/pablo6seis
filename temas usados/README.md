@@ -1,6 +1,6 @@
 # Temas usados
 
-Registro persistente para evitar repetir videos entre las siete cuentas del proyecto. Antes de proponer o escribir una pieza, consulta `REGISTRO.md` y busca el tema/ángulo tanto en la cuenta elegida como en las demás.
+Registro persistente para evitar repetir videos entre las nueve cuentas del proyecto. Antes de proponer o escribir una pieza, consulta `REGISTRO.md` y busca el tema/ángulo tanto en la cuenta elegida como en las demás.
 
 ## Cómo mantenerlo
 
